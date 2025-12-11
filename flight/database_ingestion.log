@@ -1,0 +1,164 @@
+2025-12-10 14:15:52,787 - INFO - Starting ecommerce data ingestion process...
+2025-12-10 14:15:52,794 - INFO - Connected to database: ecommerce.db
+2025-12-10 14:15:52,865 - INFO - Database schema created successfully
+2025-12-10 14:15:52,866 - INFO - Ingesting suppliers...
+2025-12-10 14:15:52,882 - INFO - Validated ecommerce_data\suppliers.csv: 50 rows, 6 columns
+2025-12-10 14:15:52,909 - INFO - Successfully ingested 50 rows into suppliers
+2025-12-10 14:15:52,911 - INFO - Ingesting customers...
+2025-12-10 14:15:52,934 - INFO - Validated ecommerce_data\customers.csv: 1000 rows, 9 columns
+2025-12-10 14:15:52,985 - INFO - Successfully ingested 1000 rows into customers
+2025-12-10 14:15:52,996 - INFO - Ingesting products...
+2025-12-10 14:15:53,003 - INFO - Validated ecommerce_data\products.csv: 500 rows, 7 columns
+2025-12-10 14:15:53,031 - INFO - Successfully ingested 500 rows into products
+2025-12-10 14:15:53,032 - INFO - Ingesting orders...
+2025-12-10 14:15:53,042 - INFO - Validated ecommerce_data\orders.csv: 2000 rows, 6 columns
+2025-12-10 14:15:53,071 - INFO - Successfully ingested 2000 rows into orders
+2025-12-10 14:15:53,073 - INFO - Ingesting order_items...
+2025-12-10 14:15:53,081 - INFO - Validated ecommerce_data\order_items.csv: 5000 rows, 5 columns
+2025-12-10 14:15:53,104 - INFO - Successfully ingested 5000 rows into order_items
+2025-12-10 14:15:53,149 - INFO - Database indexes created successfully
+2025-12-10 14:15:53,152 - INFO - Data integrity check results:
+2025-12-10 14:15:53,152 - INFO -   Orphaned products (invalid supplier_id): 0
+2025-12-10 14:15:53,153 - INFO -   Orphaned orders (invalid customer_id): 0
+2025-12-10 14:15:53,154 - INFO -   Orphaned order_items (invalid order_id): 0
+2025-12-10 14:15:53,154 - INFO -   Orphaned order_items (invalid product_id): 0
+2025-12-10 14:15:53,155 - INFO - 
+==================================================
+2025-12-10 14:15:53,156 - INFO - DATABASE INGESTION SUMMARY REPORT
+2025-12-10 14:15:53,156 - INFO - ==================================================
+2025-12-10 14:15:53,180 - INFO - 
+Total tables processed: 5
+2025-12-10 14:15:53,180 - INFO - Successful ingestions: 5
+2025-12-10 14:15:53,180 - INFO - Total rows inserted: 8550
+2025-12-10 14:15:53,181 - INFO - 
+Database contains 5 tables:
+2025-12-10 14:15:53,182 - INFO -   customers: 1000 records
+2025-12-10 14:15:53,182 - INFO -   suppliers: 50 records
+2025-12-10 14:15:53,183 - INFO -   products: 500 records
+2025-12-10 14:15:53,183 - INFO -   orders: 2000 records
+2025-12-10 14:15:53,184 - INFO -   order_items: 5000 records
+2025-12-10 14:15:53,184 - INFO - Database connection closed
+2025-12-10 14:15:53,185 - INFO - Data ingestion completed successfully!
+2025-12-10 14:25:56,897 - INFO - Starting ecommerce data ingestion process...
+2025-12-10 14:25:56,904 - INFO - Database backup created: ecommerce.db.backup_20251210_142556
+2025-12-10 14:25:56,906 - INFO - Connected to database: ecommerce.db
+2025-12-10 14:25:56,908 - INFO - Database schema created successfully
+2025-12-10 14:25:56,909 - INFO - Ingesting suppliers...
+2025-12-10 14:25:56,916 - INFO - Validated ecommerce_data\suppliers.csv: 50 rows, 6 columns
+2025-12-10 14:25:56,921 - ERROR - Failed to ingest suppliers: UNIQUE constraint failed: suppliers.supplier_id
+2025-12-10 14:25:56,922 - INFO - Ingesting customers...
+2025-12-10 14:25:56,932 - INFO - Validated ecommerce_data\customers.csv: 1000 rows, 9 columns
+2025-12-10 14:25:56,939 - ERROR - Failed to ingest customers: UNIQUE constraint failed: customers.customer_id
+2025-12-10 14:25:56,940 - INFO - Ingesting products...
+2025-12-10 14:25:56,946 - INFO - Validated ecommerce_data\products.csv: 500 rows, 7 columns
+2025-12-10 14:25:56,952 - ERROR - Failed to ingest products: UNIQUE constraint failed: products.product_id
+2025-12-10 14:25:56,953 - INFO - Ingesting orders...
+2025-12-10 14:25:56,963 - INFO - Validated ecommerce_data\orders.csv: 2000 rows, 6 columns
+2025-12-10 14:25:56,969 - ERROR - Failed to ingest orders: UNIQUE constraint failed: orders.order_id
+2025-12-10 14:25:56,970 - INFO - Ingesting order_items...
+2025-12-10 14:25:56,977 - INFO - Validated ecommerce_data\order_items.csv: 5000 rows, 5 columns
+2025-12-10 14:25:56,984 - ERROR - Failed to ingest order_items: UNIQUE constraint failed: order_items.order_item_id
+2025-12-10 14:25:56,988 - INFO - Data integrity check results:
+2025-12-10 14:25:56,989 - INFO -   Orphaned products (invalid supplier_id): 0
+2025-12-10 14:25:56,989 - INFO -   Orphaned orders (invalid customer_id): 0
+2025-12-10 14:25:56,990 - INFO -   Orphaned order_items (invalid order_id): 0
+2025-12-10 14:25:56,990 - INFO -   Orphaned order_items (invalid product_id): 0
+2025-12-10 14:25:56,991 - INFO - 
+==================================================
+2025-12-10 14:25:56,991 - INFO - DATABASE INGESTION SUMMARY REPORT
+2025-12-10 14:25:56,991 - INFO - ==================================================
+2025-12-10 14:25:57,050 - INFO - 
+Total tables processed: 5
+2025-12-10 14:25:57,051 - INFO - Successful ingestions: 0
+2025-12-10 14:25:57,051 - INFO - Total rows inserted: 0
+2025-12-10 14:25:57,052 - INFO - 
+Database contains 5 tables:
+2025-12-10 14:25:57,053 - INFO -   customers: 1000 records
+2025-12-10 14:25:57,054 - INFO -   suppliers: 50 records
+2025-12-10 14:25:57,056 - INFO -   products: 500 records
+2025-12-10 14:25:57,056 - INFO -   orders: 2000 records
+2025-12-10 14:25:57,058 - INFO -   order_items: 5000 records
+2025-12-10 14:25:57,064 - INFO - Database connection closed
+2025-12-10 14:25:57,064 - ERROR - Data ingestion completed with errors. Check the log for details.
+2025-12-10 14:26:04,048 - INFO - Starting ecommerce data ingestion process...
+2025-12-10 14:26:04,055 - INFO - Database backup created: ecommerce.db.backup_20251210_142604
+2025-12-10 14:26:04,060 - INFO - Connected to database: ecommerce.db
+2025-12-10 14:26:04,065 - INFO - Database schema created successfully
+2025-12-10 14:26:04,067 - INFO - Ingesting suppliers...
+2025-12-10 14:26:04,076 - INFO - Validated ecommerce_data\suppliers.csv: 50 rows, 6 columns
+2025-12-10 14:26:04,083 - ERROR - Failed to ingest suppliers: UNIQUE constraint failed: suppliers.supplier_id
+2025-12-10 14:26:04,084 - INFO - Ingesting customers...
+2025-12-10 14:26:04,101 - INFO - Validated ecommerce_data\customers.csv: 1000 rows, 9 columns
+2025-12-10 14:26:04,117 - ERROR - Failed to ingest customers: UNIQUE constraint failed: customers.customer_id
+2025-12-10 14:26:04,119 - INFO - Ingesting products...
+2025-12-10 14:26:04,131 - INFO - Validated ecommerce_data\products.csv: 500 rows, 7 columns
+2025-12-10 14:26:04,151 - ERROR - Failed to ingest products: UNIQUE constraint failed: products.product_id
+2025-12-10 14:26:04,154 - INFO - Ingesting orders...
+2025-12-10 14:26:04,171 - INFO - Validated ecommerce_data\orders.csv: 2000 rows, 6 columns
+2025-12-10 14:26:04,185 - ERROR - Failed to ingest orders: UNIQUE constraint failed: orders.order_id
+2025-12-10 14:26:04,186 - INFO - Ingesting order_items...
+2025-12-10 14:26:04,204 - INFO - Validated ecommerce_data\order_items.csv: 5000 rows, 5 columns
+2025-12-10 14:26:04,222 - ERROR - Failed to ingest order_items: UNIQUE constraint failed: order_items.order_item_id
+2025-12-10 14:26:04,234 - INFO - Data integrity check results:
+2025-12-10 14:26:04,236 - INFO -   Orphaned products (invalid supplier_id): 0
+2025-12-10 14:26:04,237 - INFO -   Orphaned orders (invalid customer_id): 0
+2025-12-10 14:26:04,239 - INFO -   Orphaned order_items (invalid order_id): 0
+2025-12-10 14:26:04,242 - INFO -   Orphaned order_items (invalid product_id): 0
+2025-12-10 14:26:04,244 - INFO - 
+==================================================
+2025-12-10 14:26:04,246 - INFO - DATABASE INGESTION SUMMARY REPORT
+2025-12-10 14:26:04,248 - INFO - ==================================================
+2025-12-10 14:26:04,303 - INFO - 
+Total tables processed: 5
+2025-12-10 14:26:04,304 - INFO - Successful ingestions: 0
+2025-12-10 14:26:04,304 - INFO - Total rows inserted: 0
+2025-12-10 14:26:04,307 - INFO - 
+Database contains 5 tables:
+2025-12-10 14:26:04,311 - INFO -   customers: 1000 records
+2025-12-10 14:26:04,313 - INFO -   suppliers: 50 records
+2025-12-10 14:26:04,314 - INFO -   products: 500 records
+2025-12-10 14:26:04,316 - INFO -   orders: 2000 records
+2025-12-10 14:26:04,317 - INFO -   order_items: 5000 records
+2025-12-10 14:26:04,319 - INFO - Database connection closed
+2025-12-10 14:26:04,320 - ERROR - Data ingestion completed with errors. Check the log for details.
+2025-12-10 14:26:53,786 - INFO - Starting ecommerce data ingestion process...
+2025-12-10 14:26:53,792 - INFO - Database backup created: ecommerce.db.backup_20251210_142653
+2025-12-10 14:26:53,793 - INFO - Connected to database: ecommerce.db
+2025-12-10 14:26:53,796 - INFO - Database schema created successfully
+2025-12-10 14:26:53,797 - INFO - Ingesting suppliers...
+2025-12-10 14:26:53,811 - INFO - Validated ecommerce_data\suppliers.csv: 50 rows, 6 columns
+2025-12-10 14:26:53,815 - ERROR - Failed to ingest suppliers: UNIQUE constraint failed: suppliers.supplier_id
+2025-12-10 14:26:53,816 - INFO - Ingesting customers...
+2025-12-10 14:26:53,838 - INFO - Validated ecommerce_data\customers.csv: 1000 rows, 9 columns
+2025-12-10 14:26:53,847 - ERROR - Failed to ingest customers: UNIQUE constraint failed: customers.customer_id
+2025-12-10 14:26:53,848 - INFO - Ingesting products...
+2025-12-10 14:26:53,858 - INFO - Validated ecommerce_data\products.csv: 500 rows, 7 columns
+2025-12-10 14:26:53,863 - ERROR - Failed to ingest products: UNIQUE constraint failed: products.product_id
+2025-12-10 14:26:53,864 - INFO - Ingesting orders...
+2025-12-10 14:26:53,876 - INFO - Validated ecommerce_data\orders.csv: 2000 rows, 6 columns
+2025-12-10 14:26:53,883 - ERROR - Failed to ingest orders: UNIQUE constraint failed: orders.order_id
+2025-12-10 14:26:53,886 - INFO - Ingesting order_items...
+2025-12-10 14:26:53,897 - INFO - Validated ecommerce_data\order_items.csv: 5000 rows, 5 columns
+2025-12-10 14:26:53,908 - ERROR - Failed to ingest order_items: UNIQUE constraint failed: order_items.order_item_id
+2025-12-10 14:26:53,912 - INFO - Data integrity check results:
+2025-12-10 14:26:53,912 - INFO -   Orphaned products (invalid supplier_id): 0
+2025-12-10 14:26:53,913 - INFO -   Orphaned orders (invalid customer_id): 0
+2025-12-10 14:26:53,913 - INFO -   Orphaned order_items (invalid order_id): 0
+2025-12-10 14:26:53,914 - INFO -   Orphaned order_items (invalid product_id): 0
+2025-12-10 14:26:53,915 - INFO - 
+==================================================
+2025-12-10 14:26:53,915 - INFO - DATABASE INGESTION SUMMARY REPORT
+2025-12-10 14:26:53,916 - INFO - ==================================================
+2025-12-10 14:26:53,947 - INFO - 
+Total tables processed: 5
+2025-12-10 14:26:53,949 - INFO - Successful ingestions: 0
+2025-12-10 14:26:53,950 - INFO - Total rows inserted: 0
+2025-12-10 14:26:53,952 - INFO - 
+Database contains 5 tables:
+2025-12-10 14:26:53,956 - INFO -   customers: 1000 records
+2025-12-10 14:26:53,959 - INFO -   suppliers: 50 records
+2025-12-10 14:26:53,961 - INFO -   products: 500 records
+2025-12-10 14:26:53,962 - INFO -   orders: 2000 records
+2025-12-10 14:26:53,963 - INFO -   order_items: 5000 records
+2025-12-10 14:26:53,964 - INFO - Database connection closed
+2025-12-10 14:26:53,964 - ERROR - Data ingestion completed with errors. Check the log for details.
